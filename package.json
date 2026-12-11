@@ -13,7 +13,7 @@
     "deploy": "gh-pages -d dist -b prod-vanilla-javascript"
   },
   "devDependencies": {
-    "autoprefixer": "^10.7.0",
+    "autoprefixer": "^10.7.1",
     "gh-pages": "^6.3.0",
     "postcss": "^8.5.33",
     "sass": "^1.108.2",
